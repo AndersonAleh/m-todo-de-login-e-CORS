@@ -2,7 +2,7 @@
   "openapi": "3.0.1",
   "info": {
     "title": "ExoApi",
-    "version": "1.0"
+    "version": "v1"
   },
   "paths": {
     "/api/Projetos": {
@@ -124,7 +124,10 @@
         "tags": [
           "Usuarios"
         ],
+        "summary": "Fazer login",
+        "description": "{\r\n\"email\":\"lucas@gmail.com\"\r\n\"senha\":\"1234\"\r\n\r\n}",
         "requestBody": {
+          "description": "Email e senha do usuario",
           "content": {
             "application/json": {
               "schema": {
@@ -145,7 +148,10 @@
         },
         "responses": {
           "200": {
-            "description": "Success"
+            "description": "Token gerado"
+          },
+          "401": {
+            "description": "Email ou senha invalidos"
           }
         }
       }
@@ -255,6 +261,19 @@
         },
         "additionalProperties": false
       }
+    },
+    "securitySchemes": {
+      "Bearer": {
+        "type": "apiKey",
+        "description": "Informe: Bearer {seu token JWT}",
+        "name": "Authorization",
+        "in": "header"
+      }
     }
-  }
+  },
+  "security": [
+    {
+      "Bearer": [ ]
+    }
+  ]
 }

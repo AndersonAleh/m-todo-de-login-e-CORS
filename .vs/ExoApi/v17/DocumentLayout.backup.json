@@ -3,16 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|c:\\users\\anderson noot\\desktop\\exoapi\\exoapi\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|solutionrelative:exoapi\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|c:\\users\\anderson noot\\desktop\\exoapi\\exoapi\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|solutionrelative:exoapi\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|c:\\users\\anderson noot\\desktop\\exoapi\\exoapi\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|solutionrelative:exoapi\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|c:\\users\\anderson noot\\desktop\\exoapi\\exoapi\\repositories\\projetorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|solutionrelative:exoapi\\repositories\\projetorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|c:\\users\\anderson noot\\desktop\\exoapi\\exoapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|solutionrelative:exoapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|c:\\users\\anderson noot\\desktop\\exoapi\\exoapi\\exoapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|solutionrelative:exoapi\\exoapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|c:\\users\\anderson noot\\desktop\\exoapi\\exoapi\\controllers\\projetoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|solutionrelative:exoapi\\controllers\\projetoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|c:\\users\\anderson noot\\desktop\\exoapi\\exoapi\\context\\exoapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -21,14 +33,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|c:\\users\\anderson noot\\desktop\\exoapi\\exoapi\\domains\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|solutionrelative:exoapi\\domains\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|c:\\users\\anderson noot\\desktop\\exoapi\\exoapi\\repositories\\projetorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|solutionrelative:exoapi\\repositories\\projetorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|c:\\users\\anderson noot\\desktop\\exoapi\\exoapi\\controllers\\projetoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|solutionrelative:exoapi\\controllers\\projetoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2CFC928D-7601-452D-BF6F-9B5F2BA37079}|ExoApi\\ExoApi.csproj|c:\\users\\anderson noot\\desktop\\exoapi\\exoapi\\domains\\projeto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -42,50 +46,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "UsuarioRepository.cs",
               "DocumentMoniker": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\Repositories\\UsuarioRepository.cs",
               "RelativeDocumentMoniker": "ExoApi\\Repositories\\UsuarioRepository.cs",
               "ToolTip": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\Repositories\\UsuarioRepository.cs",
               "RelativeToolTip": "ExoApi\\Repositories\\UsuarioRepository.cs",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAgwDYAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-18T01:22:19.698Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\Program.cs",
-              "RelativeDocumentMoniker": "ExoApi\\Program.cs",
-              "ToolTip": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\Program.cs",
-              "RelativeToolTip": "ExoApi\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T01:48:40.957Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "UsuariosController.cs",
-              "DocumentMoniker": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\Controllers\\UsuariosController.cs",
-              "RelativeDocumentMoniker": "ExoApi\\Controllers\\UsuariosController.cs",
-              "ToolTip": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\Controllers\\UsuariosController.cs",
-              "RelativeToolTip": "ExoApi\\Controllers\\UsuariosController.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAowDMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-18T01:35:34.213Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "Usuario.cs",
               "DocumentMoniker": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\Domains\\Usuario.cs",
               "RelativeDocumentMoniker": "ExoApi\\Domains\\Usuario.cs",
@@ -98,7 +76,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "ExoApiContext.cs",
               "DocumentMoniker": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\Context\\ExoApiContext.cs",
               "RelativeDocumentMoniker": "ExoApi\\Context\\ExoApiContext.cs",
@@ -111,20 +89,72 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 5,
               "Title": "ProjetosController.cs",
               "DocumentMoniker": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\Controllers\\ProjetosController.cs",
               "RelativeDocumentMoniker": "ExoApi\\Controllers\\ProjetosController.cs",
               "ToolTip": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\Controllers\\ProjetosController.cs",
               "RelativeToolTip": "ExoApi\\Controllers\\ProjetosController.cs",
-              "ViewState": "AgIAADQAAAAAAAAAAAAcwDYAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-16T00:40:26.434Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 2,
+              "Title": "ProjetoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\Repositories\\ProjetoRepository.cs",
+              "RelativeDocumentMoniker": "ExoApi\\Repositories\\ProjetoRepository.cs",
+              "ToolTip": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\Repositories\\ProjetoRepository.cs",
+              "RelativeToolTip": "ExoApi\\Repositories\\ProjetoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwBMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T23:34:15.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "ExoApi\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "ExoApi\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAkwDUAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T01:35:34.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\Program.cs",
+              "RelativeDocumentMoniker": "ExoApi\\Program.cs",
+              "ToolTip": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\Program.cs",
+              "RelativeToolTip": "ExoApi\\Program.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T01:48:40.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExoApi",
+              "DocumentMoniker": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\ExoApi.csproj",
+              "RelativeDocumentMoniker": "ExoApi\\ExoApi.csproj",
+              "ToolTip": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\ExoApi.csproj",
+              "RelativeToolTip": "ExoApi\\ExoApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-19T02:16:42.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "Projeto.cs",
               "DocumentMoniker": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\Domains\\Projeto.cs",
               "RelativeDocumentMoniker": "ExoApi\\Domains\\Projeto.cs",
@@ -133,19 +163,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-16T00:08:17.881Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ProjetoRepository.cs",
-              "DocumentMoniker": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\Repositories\\ProjetoRepository.cs",
-              "RelativeDocumentMoniker": "ExoApi\\Repositories\\ProjetoRepository.cs",
-              "ToolTip": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\Repositories\\ProjetoRepository.cs",
-              "RelativeToolTip": "ExoApi\\Repositories\\ProjetoRepository.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAqwBkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T23:34:15.349Z",
-              "EditorCaption": ""
             }
           ]
         }

@@ -137,3 +137,7 @@ C:\Users\Anderson Noot\Desktop\ExoApi\ExoApi\obj\Debug\net6.0\refint\ExoApi.dll
 C:\Users\Anderson Noot\Desktop\ExoApi\ExoApi\obj\Debug\net6.0\ExoApi.pdb
 C:\Users\Anderson Noot\Desktop\ExoApi\ExoApi\obj\Debug\net6.0\ExoApi.genruntimeconfig.cache
 C:\Users\Anderson Noot\Desktop\ExoApi\ExoApi\obj\Debug\net6.0\ref\ExoApi.dll
+C:\Users\Anderson Noot\Desktop\ExoApi\ExoApi\bin\Debug\net6.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Anderson Noot\Desktop\ExoApi\ExoApi\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Anderson Noot\Desktop\ExoApi\ExoApi\bin\Debug\net6.0\ExoApi.xml
+C:\Users\Anderson Noot\Desktop\ExoApi\ExoApi\obj\Debug\net6.0\ExoApi.xml

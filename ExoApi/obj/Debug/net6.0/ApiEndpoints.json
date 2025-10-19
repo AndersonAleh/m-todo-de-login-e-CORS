@@ -74,7 +74,7 @@
   },
   {
     "ContainingType": "ExoApi.Controllers.UsuariosController",
-    "Method": "CriarUsuario",
+    "Method": "FazerLogin",
     "RelativePath": "api/Usuarios",
     "HttpMethod": "POST",
     "IsController": true,

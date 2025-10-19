@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ExoApi</name>
+    </assembly>
+    <members>
+        <member name="M:ExoApi.Controllers.UsuariosController.FazerLogin(ExoApi.Domains.Usuario)">
+            <summary>
+            Fazer login
+            </summary>
+            <remarks>
+            {
+            "email":"lucas@gmail.com"
+            "senha":"1234"
+            
+            }
+            </remarks>
+            <param name="usuario">Email e senha do usuario</param>
+            <returns>Token de autenticacao</returns>
+            <response code="200">Token gerado</response>
+            <response code="401">Email ou senha invalidos</response>
+        </member>
+    </members>
+</doc>

@@ -50,5 +50,10 @@ namespace ExoApi.Repositories
             _context.Usuarios.Remove(usuario);
             _context.SaveChanges();
         }
+
+        public Usuario BuscarPorEmailESenha(Usuario usuario)
+        {
+          return _context.Usuarios.FirstOrDefault(x => x.Email == usuario.Email && x.Senha == usuario.Senha);
+        }
     }
 }
